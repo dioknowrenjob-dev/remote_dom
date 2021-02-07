@@ -34,6 +34,8 @@ import {Children} from './Children';
 import {forwardRef} from './forward-ref';
 import {memo} from './memo';
 import {PureComponent} from './PureComponent';
+import {StrictMode} from './StrictMode';
+import {version} from './version';
 import {
   cloneElement,
   createFactory,
@@ -41,15 +43,7 @@ import {
   // eslint-disable-next-line @typescript-eslint/camelcase
   unstable_batchedUpdates,
 } from './uncommon';
-
-// trick libraries to think we are react
-const version = '16.8.0';
-
-/**
- * Strict Mode is not implemented in mini-react, so we provide a stand-in for it
- * that just renders its children without imposing any restrictions.
- */
-const StrictMode = Fragment;
+import {React} from './react';
 
 export {
   // @remote-ui/react compatibility
@@ -77,38 +71,6 @@ export {
   unmountComponentAtNode,
   // eslint-disable-next-line @typescript-eslint/camelcase
   unstable_batchedUpdates,
-  useState,
-  useReducer,
-  useMemo,
-  useCallback,
-  useContext,
-  useEffect,
-  useLayoutEffect,
-  useRef,
-  useImperativeHandle,
-  useDebugValue,
-};
-
-// More react compatibility
-const React = {
-  version,
-  cloneElement,
-  createElement,
-  createRef,
-  createContext,
-  isValidElement,
-  StrictMode,
-  Fragment,
-  Component,
-  Children,
-  forwardRef,
-  memo,
-  PureComponent,
-  createFactory,
-  unmountComponentAtNode,
-  // eslint-disable-next-line @typescript-eslint/camelcase
-  unstable_batchedUpdates,
-  render,
   useState,
   useReducer,
   useMemo,
