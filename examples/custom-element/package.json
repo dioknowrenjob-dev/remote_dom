@@ -7,7 +7,7 @@
     "start": "vite"
   },
   "dependencies": {
-    "@quilted/threads": "^3.0.0",
+    "@quilted/threads": "^4.0.1",
     "@remote-dom/core": "workspace:*"
   }
 }
