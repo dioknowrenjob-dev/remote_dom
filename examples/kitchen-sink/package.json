@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@preact/signals": "^1.3.0",
-    "@quilted/threads": "^3.0.0",
+    "@quilted/threads": "^4.0.1",
     "@remote-dom/compat": "workspace:*",
     "@remote-dom/core": "workspace:*",
     "@remote-dom/preact": "workspace:*",
